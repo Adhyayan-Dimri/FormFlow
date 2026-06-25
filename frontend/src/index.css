@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-ink-950 text-ink-100 font-body antialiased;
+  }
+  * { box-sizing: border-box; }
+}
+
+@layer components {
+  .card { @apply bg-ink-800 border border-ink-600 rounded-2xl; }
+  .card-hover { @apply hover:border-ink-400 hover:bg-ink-700 transition-all duration-200; }
+  .input { @apply w-full bg-ink-900 border border-ink-600 rounded-xl px-4 py-2.5 text-ink-100 placeholder-ink-400 text-sm font-body focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/30 transition-all duration-150; }
+  .btn { @apply inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-body font-medium text-sm transition-all duration-150 cursor-pointer; }
+  .btn-primary { @apply btn bg-accent hover:bg-accent-dark text-white shadow-glow-sm hover:shadow-glow; }
+  .btn-ghost { @apply btn bg-transparent border border-ink-600 text-ink-200 hover:border-ink-400 hover:text-ink-50 hover:bg-ink-700; }
+  .btn-danger { @apply btn bg-transparent border border-red-500/40 text-red-400 hover:bg-red-500/10 hover:border-red-400; }
+  .label { @apply block text-xs font-medium text-ink-400 uppercase tracking-wider mb-1.5; }
+  .badge { @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium; }
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { @apply bg-ink-600 rounded-full; }
+
+.animate-fade-up { animation: fadeUp 0.4s ease both; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.stagger > * { animation: fadeUp 0.4s ease both; }
+.stagger > *:nth-child(1) { animation-delay: 0ms; }
+.stagger > *:nth-child(2) { animation-delay: 60ms; }
+.stagger > *:nth-child(3) { animation-delay: 120ms; }
+.stagger > *:nth-child(4) { animation-delay: 180ms; }
+.stagger > *:nth-child(5) { animation-delay: 240ms; }
