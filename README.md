@@ -63,7 +63,7 @@ View all submissions from a dedicated dashboard with expandable respondent detai
 | Styling  | Tailwind CSS     |
 | Backend  | FastAPI, Uvicorn |
 | Database | SQLite           |
-| AI       | GROK API         |
+| AI       | GROQ API         |
 
 ## Architecture
 
@@ -110,7 +110,7 @@ formflow/
 ### Configure Environment
 
 ```bash
-export GROK_API_KEY=<your-api-key>
+export GROQ_API_KEY=<your-api-key>
 ```
 
 ### Manual Setup
